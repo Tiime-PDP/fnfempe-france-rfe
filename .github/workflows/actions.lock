@@ -8,12 +8,12 @@ workflows:
     '.github/workflows/ci.yml':
         - 'actions/checkout@v7.0.1'
         - 'ramsey/composer-install@v4'
-        - 'shivammathur/setup-php@2.40.0'
+        - 'shivammathur/setup-php@2.41.0'
     '.github/workflows/upstream-version-check.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/github-script@v9.0.0'
         - 'peter-evans/create-pull-request@v8.1.3'
-        - 'shivammathur/setup-php@2.40.0'
+        - 'shivammathur/setup-php@2.41.0'
 dependencies:
     'actions/cache@27d5ce7f107fe9357f9df03efb73ab90386fccae':
         ref: 'v5.0.5'
@@ -42,8 +42,8 @@ dependencies:
         repo_id: 296427614
         uses:
             - 'actions/cache@27d5ce7f107fe9357f9df03efb73ab90386fccae'
-    'shivammathur/setup-php@2.40.0':
-        ref: '2.40.0'
-        commit: 'sha1-eb7c497e18156a6bbabfef1d3a82760b9eda3962'
+    'shivammathur/setup-php@2.41.0':
+        ref: '2.41.0'
+        commit: 'sha1-c91f2a269170e088f7ac26baf75b2ed61772ce8a'
         owner_id: 1571086
         repo_id: 206578964
